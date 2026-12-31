@@ -171,6 +171,6 @@ flowchart LR
 |---|---|
 | `src/data_gen.v` | 게임 로직 및 픽셀 데이터 생성 (모듈명 `data_gen2`) |
 | `constraints/pin_assignments.qsf` | DE2 핀 할당 |
-| `images/` | 발표 자료 이미지, 개발 중 테스트 GIF |
+| `images/` | 자료 이미지, 개발 중 테스트 GIF |
 
 > 팀에서 작성한 코드만 포함했으며, 실습 제공 모듈이 없어 이 저장소만으로는 빌드되지 않습니다.
