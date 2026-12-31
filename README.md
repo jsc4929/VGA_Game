@@ -138,7 +138,9 @@ flowchart LR
 
 <img src="images/targets.png" width="500" alt="Targets">
 
-<img src="images/hpbar.png" width="500" alt="HP bar">
+<img src="images/hpbar_before.png" width="500" alt="HP bar before">
+
+<img src="images/hpbar_after.png" width="500" alt="HP bar after">
 
 ## 5. Project Contribution
 
