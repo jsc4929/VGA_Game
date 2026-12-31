@@ -100,7 +100,9 @@ flowchart LR
 
 <img src="images/aim.gif" width="420" alt="Aim and gun movement">
 
-<img src="images/aim.png" width="160" alt="Aim before and during shooting">
+<img src="images/aim_off.png" width="160" alt="Aim before shooting">
+
+<img src="images/aim_on.png" width="160" alt="Aim during shooting">
 
 <img src="images/gun.png" width="700" alt="Gun shapes and aim regions">
 
